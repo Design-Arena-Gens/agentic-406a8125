@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fdf8ef;
+  --foreground: #1f1f1f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: radial-gradient(circle at top left, #fff7d6 0%, #fdebd2 45%, #f5f0ff 100%);
+  color: var(--foreground);
+  font-family: var(--font-display-poppins), "Poppins", "Segoe UI", Tahoma,
+    Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display-poppins), "Poppins", "Segoe UI", sans-serif;
+  }
+}
+
+@layer utilities {
+  .glow-soft {
+    box-shadow: 0 25px 60px -20px rgba(252, 210, 98, 0.55), 0 12px 40px -18px rgba(59, 130, 246, 0.4);
+  }
+
+  .plate-shadow {
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35),
+      0 24px 44px rgba(195, 140, 54, 0.35),
+      0 18px 32px rgba(35, 118, 103, 0.25);
+  }
+
+  .calligraphy-blur {
+    text-shadow: 0 7px 22px rgba(252, 210, 98, 0.65), 0 3px 12px rgba(255, 255, 255, 0.8);
+  }
+
+  .noor-glow {
+    box-shadow: 0 0 25px 5px rgba(255, 248, 194, 0.7);
+  }
+}
